@@ -1,0 +1,4 @@
+build/
+.perf/
+*.o
+.DS_Store
